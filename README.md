@@ -27,9 +27,10 @@
   <img src="https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white" />
   <img src="https://img.shields.io/badge/MATLAB-FF8000?logo=mathworks&logoColor=white" />
 </p>
+
 ---
 
-## 💬 Let's Connect!
+### 💬 Let's Connect!
 For me, data science is first and foremost a toolkit for solving real-world problems. Whether I'm building pipelines and models in Python or teaching the logic behind them, my goal is to make data understandable and actionable.
 
 Always happy to exchange ideas about new technologies, teaching, and data-driven projects—feel free to reach out!
